@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .basic {
+        border-style: solid;
+        padding: 30px;
+        font-size: 20px;
+      }
+      .dotted {
+        border-style: dotted;
+        border-color: red;
+        border-bottom-width: thick;
+        border-top-width: thin;
+        border-left-width: 20px;
+        padding: 40px;
+      }
+      .dashed {
+        border-style: dashed;
+        border-top-color: red;
+        border-bottom-color: green;
+        border-width: thick;
+      }
+
+      .outset{
+        border-style: outset;
+        border-color: red;
+      }
+      .imageBorder {
+        border: 20px solid transparent;
+        border-image: url("./Ronaldo.jpg") 500;
+        padding: 30px;
+      }
+      .mix {
+        border-top-style: solid;
+        border-bottom-style: dashed;
+        border-left-style: double;
+        border-right-style: dotted;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="basic">Lorem, ipsum dolor.</div>
+    <br /><br />
+    <div class="dotted">Lorem, ipsum dolor.</div>
+    <br /><br />
+    <div class="dashed">Lorem, ipsum dolor.</div>
+    <br /><br />
+    <div class="outset">Lorem, ipsum dolor.</div>
+
+    <br /><br /><br />
+    <div class="imageBorder">Lorem ipsum dolor sit amet.</div>
+
+    <br /><br /><br /><br />
+    <div class="mix">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis iure quia
+      modi esse exercitationem assumenda ad rem architecto quaerat consequatur.
+    </div>
+  </body>
+</html>
